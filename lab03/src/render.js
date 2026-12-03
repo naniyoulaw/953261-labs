@@ -16,6 +16,8 @@ export function escapeHtml(text) {
 //   sold out: class "card sold-out" and the text "50 THB · sold out"
 export function menuCard(item) {
   // TODO Task 5
+  const 
+  
 }
 
 // Task 6 — all cards as ONE string. An empty array gives <li class="empty">No items found</li>
