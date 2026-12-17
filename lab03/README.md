@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Siripong Wathisanon_ |
+| **Nickname** | _Tonmai_ |
+| **Student ID** | _692115039_ |
 | **Section** | 701 |
 
 ## How to run
@@ -24,10 +24,13 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 
 ![My Kad Café page](screenshot.png)
 
+
 ## What I learned today
 
 _Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
+first await(fetch) is for response and second await(res.json) is for read and parse data,if it fail it should show an error message
 
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+Explain how to use await and find menu.json file,and use for guide task5,8,and guide for main.js task
