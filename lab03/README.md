@@ -24,9 +24,14 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 
 ![My Kad Café page](screenshot.png)
 
+<<<<<<< Updated upstream
 
 ## What I learned today
+=======
+>>>>>>> Stashed changes
 
+## What I learned today
+        
 _Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
 first await(fetch) is for response and second await(res.json) is for read and parse data,if it fail it should show an error message
 
