@@ -23,25 +23,39 @@ app.get("/", (req, res) => {
 
 // Task 3 — GET /menu → render views/menu.ejs with { title: "Menu", items }
 //          GET /menu?category=drink → only that category (the same filter as in Lab 4)
-// TODO
 app.get("/menu", (req, res) => {
   const category = req.query.category;
   let items = menu;
   if (category) {
-    items = menu.filter(item => item.category === category);
+    items = menu.filter((item) => item.category === category);
   }
-  res.render("menu", {
-    title: "Menu",
-    items
-  });
+  res.render("menu", { title: "Menu", items });
 });
 
 // Task 4 — GET /menu/F01 → render views/item.ejs with { title: item.name, item }
 //          unknown id    → status 404, render views/404.ejs with { title: "Not found" }
 // TODO
+app.get("/menu/:id", (req, res) => {
+  const id = req.params.id;
+  const item = menu.find((item) => item.id === id);
+  if (!item) {
+    res.status(404).render("404", { title: "Not found" });
+    return;
+  }
+  res.render("item", {
+    title: item.name,
+    item
+  });
+});
 
 // Task 6 (solo) — GET /about → render views/about.ejs with { title: "About", shop }
 // TODO
-
+app.get("/about")
 // Task 5 — any other address → status 404, render views/404.ejs.  Keep it LAST.
 // TODO
+app.use((req, res) => {
+
+    res.status(404).render("404", { title: "Not found" });
+    return;
+  
+})
